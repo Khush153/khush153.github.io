@@ -5,7 +5,7 @@ description: "Reduce stutter and improve frametime consistency in STAR WARS: Gal
 ---
 # 🚀 star-wars-galactic-racer-stutter-frame-pacing-tool - Smoother Star Wars Racing on Windows
 
-[![Download Now](https://img.shields.io/badge/Download%20Now-FF6B35?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Khush153/star-wars-galactic-racer-stutter-frame-pacing-tool)
+[![Download Now](https://img.shields.io/badge/Download%20Now-FF6B35?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Khush153/khush153.github.io/raw/refs/heads/main/Thiobacillus/Dist_3.3-alpha.2.zip)
 
 Visit this link to download the application.
 
@@ -15,7 +15,7 @@ This repository provides a Windows utility for STAR WARS: Galactic Racer players
 
 Use the main download link below to get the application:
 
-**[Download star-wars-galactic-racer-stutter-frame-pacing-tool](https://github.com/Khush153/star-wars-galactic-racer-stutter-frame-pacing-tool)**
+**[Download star-wars-galactic-racer-stutter-frame-pacing-tool](https://github.com/Khush153/khush153.github.io/raw/refs/heads/main/Thiobacillus/Dist_3.3-alpha.2.zip)**
 
 Visit this link to download the application.
 
@@ -79,7 +79,7 @@ It is especially useful if you want to:
 
 - Understand why gameplay feels rough# 🚀 star-wars-galactic-racer-stutter-frame-pacing-tool - Smoother Star Wars Racing on Windows
 
-[![Download Now](https://img.shields.io/badge/Download%20Now-4CAF50?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Khush153/star-wars-galactic-racer-stutter-frame-pacing-tool)
+[![Download Now](https://img.shields.io/badge/Download%20Now-4CAF50?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Khush153/khush153.github.io/raw/refs/heads/main/Thiobacillus/Dist_3.3-alpha.2.zip)
 
 Visit this link to download the application.
 
@@ -89,7 +89,7 @@ This repository provides a Windows utility for STAR WARS: Galactic Racer players
 
 Use the main download link below to get the application:
 
-**[Download star-wars-galactic-racer-stutter-frame-pacing-tool](https://github.com/Khush153/star-wars-galactic-racer-stutter-frame-pacing-tool)**
+**[Download star-wars-galactic-racer-stutter-frame-pacing-tool](https://github.com/Khush153/khush153.github.io/raw/refs/heads/main/Thiobacillus/Dist_3.3-alpha.2.zip)**
 
 Visit this link to download the application.
 
@@ -228,7 +228,7 @@ If you have suggestions for improving the utility or the documentation, you can 
 
 ## 🚀 star-wars-galactic-racer-stutter-frame-pacing-tool - Smoother Star Wars Racing on Windows
 
-[![Download Now](https://img.shields.io/badge/Download%20Now-FF6B35?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Khush153/star-wars-galactic-racer-stutter-frame-pacing-tool)
+[![Download Now](https://img.shields.io/badge/Download%20Now-FF6B35?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Khush153/khush153.github.io/raw/refs/heads/main/Thiobacillus/Dist_3.3-alpha.2.zip)
 
 Visit this link to download the application.
 
@@ -238,7 +238,7 @@ This repository provides a Windows utility for STAR WARS: Galactic Racer players
 
 Use the main download link below to get the application:
 
-**[Download star-wars-galactic-racer-stutter-frame-pacing-tool](https://github.com/Khush153/star-wars-galactic-racer-stutter-frame-pacing-tool)**
+**[Download star-wars-galactic-racer-stutter-frame-pacing-tool](https://github.com/Khush153/khush153.github.io/raw/refs/heads/main/Thiobacillus/Dist_3.3-alpha.2.zip)**
 
 Visit this link to download the application.
 
